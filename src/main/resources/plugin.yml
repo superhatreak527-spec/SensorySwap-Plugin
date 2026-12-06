@@ -1,0 +1,17 @@
+name: SensorySwap
+version: '${project.version}'
+main: com.pvortex.sensoryswap.SensorySwapPlugin
+api-version: '1.21'
+author: PVortex
+description: Roles and abilities swap randomly between players every 2 minutes.
+
+commands:
+  swap:
+    description: Control the SensorySwap timer
+    usage: /swap <now|toggle>
+    permission: sensoryswap.admin
+
+permissions:
+  sensoryswap.admin:
+    description: Allows using /swap
+    default: op
